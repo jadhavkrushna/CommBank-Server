@@ -405,3 +405,8 @@ ASALocalRun/
 .localhistory/
 
 
+
+# Secrets
+Secrets.json
+**/Secrets.json
+appsettings.Development.json
